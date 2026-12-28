@@ -29,9 +29,9 @@ from pathlib import Path
 env_path = Path(__file__).resolve().parent / ".env"
 load_dotenv(dotenv_path=env_path)
 
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
-WEATHERSTACK_API_KEY = os.getenv("Weather_API_KEY")
-TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
+OPENROUTER_API_KEY =  st.secrets["OPENROUTER_API_KEY"]
+WEATHERSTACK_API_KEY = st.secrets["WEATHERSTACK_API_KEY"]
+TAVILY_API_KEY = st.secrets["TAVILY_API_KEY"]
 
 
 # Check API keys
